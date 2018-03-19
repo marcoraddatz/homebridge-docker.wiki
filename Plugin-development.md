@@ -26,3 +26,8 @@ Manually set a timezone. (This environment variable is equal to Linux' TZ variab
 #### HOMEBRIDGE_VERSION
 
 To avoid breaks with either new Homebridge releases or iOS updates, you can force the installation of a specific Homebridge version. `HOMEBRIDGE_VERSION` accepts any release tag (f.e "0.4.17") or valid NPM version range.
+
+
+#### DS_HOSTNAME
+
+Set the DiskStation hostname. This can be helpful, if Homekit doesn't find your local DiskStation. The name must match exactly.
