@@ -15,4 +15,4 @@
 
 ***
 
-Many thanks to @davidjgonzalez
+Many thanks to [davidjgonzalez](https://github.com/davidjgonzalez)!
