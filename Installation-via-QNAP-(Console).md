@@ -67,4 +67,4 @@ also, you can hand over to Container Station web interface do the remaining stuf
 
 ***
 
-Many thanks to @j796160836
+Many thanks to [j796160836](https://github.com/j796160836)!
