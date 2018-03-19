@@ -30,4 +30,4 @@ To avoid breaks with either new Homebridge releases or iOS updates, you can forc
 
 #### DS_HOSTNAME
 
-Set the DiskStation hostname. This can be helpful, if Homekit doesn't find your local DiskStation. The name must match exactly.
+Set the DiskStation hostname. This can be helpful, if Homekit doesn't find your local DiskStation. The value should exactly match the server name as shown under `Synology DSM Control Panel` -> `Info Centre` -> `Server name`. It should contain no spaces or special characters.
