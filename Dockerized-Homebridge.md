@@ -6,7 +6,7 @@
 ## Quickstart
 
 ### Console
-* [[Console|Installation-via-Console]]
+* [[Console Helpers|Installation-via-Console]]
 * [[QNAP|Installation-via-QNAP-(Console)]]
 
 ### GUI
