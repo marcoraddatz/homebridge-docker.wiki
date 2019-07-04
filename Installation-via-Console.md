@@ -1,1 +1,1 @@
-There are many Docker commands that can be run via the `homebridge.sh` script. Please have a look [at the file](homebridge.sh), it should be self-explaining.
+There are many Docker commands that can be run via the `homebridge.sh` script. Please have a look [at the file](https://github.com/marcoraddatz/homebridge-docker/blob/master/homebridge.sh), it should be self-explaining.
