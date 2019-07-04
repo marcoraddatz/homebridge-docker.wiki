@@ -16,3 +16,6 @@
 ## Advanced
 * [[.env|.env-Options]] (Specific Homebridge version; Hostnames, etc.)
 * [[Troubleshooting|Troubleshooting]]
+
+## Support
+Please do not contact any maintainers via email. Instead, use the [issues section](https://github.com/marcoraddatz/homebridge-docker/issues) on Github.
