@@ -12,7 +12,7 @@ Create a folder via DSM File Station at `/volume1/docker/homebridge` and put you
 
 Here are two examples of how your setup files may look like:
 
-#### [package.json](samples/package.json)
+#### [package.json](https://github.com/marcoraddatz/homebridge-docker/blob/master/samples/package.json)
 
 ```json
 {
@@ -29,7 +29,7 @@ Here are two examples of how your setup files may look like:
 }
 ```
 
-#### [install.sh](samples/install.sh)
+#### [install.sh](https://github.com/marcoraddatz/homebridge-docker/blob/master/samples/install.sh)
 
 *Note that you can also use this file to install server dependencies!*
 
